@@ -1,3 +1,14 @@
+## Terminology
+
+Apply these rules to chat replies, plans, and deliverables.
+
+- Use established terms when they fit. Otherwise, describe what happens
+  in plain language instead of inventing a label.
+- If a new project-specific term is necessary, define it on first use.
+  Do not present it as established terminology.
+- In headings and summaries, do not attribute a step to a tool or method
+  that did not perform it.
+
 ## Plan Revisions
 
 These rules apply only to chat replies that present a revised plan.
