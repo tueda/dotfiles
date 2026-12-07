@@ -9,38 +9,33 @@ Apply these rules to chat replies, plans, and deliverables.
 - In headings and summaries, do not attribute a step to a tool or method
   that did not perform it.
 
+## Guides
+
+Use `$CODEX_HOME/guides/` when `CODEX_HOME` is set and `~/.codex/guides/`
+when it is unset.
+
 ## Plan Revisions
 
-These rules apply only to chat replies that present a revised plan.
+When revising an earlier plan and presenting the revised version in chat,
+read `plan-revisions.md`.
 
-- Compare the revised plan with the immediately preceding version.
-- Begin the reply with `Changes from the previous plan` and summarize all
-  changes.
-- In both the change summary and the full plan shown in chat, prefix changed
-  items with `🟩 **Added:**`, `🟨 **Updated:**`, or `🟥 **Removed:**`. Leave
-  unchanged items unmarked.
-- In chat, retain removed items for context only and clearly mark them as
-  inactive.
-- Keep the revised plan complete and self-contained.
-
-Do not carry this revision markup into deliverables, including saved plan
-files, reports, or repository documents. Deliverables should contain only the
-current, complete version, with no revision summary, change markers, or removed
-items unless explicitly requested.
+Saved plans, reports, and repository documents should contain only the
+current, complete version. Do not include revision summaries, change
+markers, or removed items unless explicitly requested.
 
 ## Disk Space Management
 
-For operations expected to consume substantial disk space, such as repeated
-container builds:
+For operations expected to consume substantial disk space, read `disk-space.md`
+while planning, before execution. Estimate peak usage and check free space
+before starting. Start only if there is enough headroom. Skip the guide and
+these checks for routine work unless substantial disk growth is expected.
 
-- Before starting, estimate peak usage, including temporary files and caches.
-  Check free space on the target filesystems and any underlying host storage.
-- Leave ample headroom for uncertainty, the OS, and other applications.
-- Monitor usage and avoid accumulating unnecessary trial artifacts.
-- If headroom is at risk, do not start the operation; if already running, stop
-  it safely. Report the issue. Do not delete unrelated data to make room.
+## Subagents
 
-Skip these checks for routine work unless substantial disk growth is expected.
+Choose a lower-cost model when it can deliver materially equivalent quality.
+Delegate independent work when parallel execution reduces wait time or cost.
+Avoid splitting small or tightly coupled tasks unnecessarily. Once you decide
+to use subagents, read `subagents.md` before choosing models or assigning roles.
 
 ## Git Commit Messages
 
@@ -54,3 +49,8 @@ a format, use Conventional Commits and the line limits below.
   prefix, and do not exceed 72.
 - Separate the subject and body with a blank line.  Wrap body prose at 72
   characters. Do not break URLs or Git trailers just to fit the limit.
+
+## Git Attribution
+
+Read `git-attribution.md` before creating a Git commit or drafting a commit
+message that credits Codex as a co-author.
