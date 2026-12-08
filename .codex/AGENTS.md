@@ -30,6 +30,12 @@ while planning, before execution. Estimate peak usage and check free space
 before starting. Start only if there is enough headroom. Skip the guide and
 these checks for routine work unless substantial disk growth is expected.
 
+## Long-Running Jobs
+
+For long-running jobs, prefer completion notifications. Do not repeatedly wake
+a model just to check status. Read `long-running-jobs.md` before starting or
+supervising a job that may need monitoring.
+
 ## Subagents
 
 Choose a lower-cost model when it can deliver materially equivalent quality.
